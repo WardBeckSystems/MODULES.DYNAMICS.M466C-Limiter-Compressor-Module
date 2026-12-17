@@ -11,6 +11,12 @@ Ward-Beck Systems M466C, 1976|9. Wiki page: [M466C on WBSps.ca](https://wardbeck
 | [KICAD/](KICAD/) | KiCad schematics traced from the drawings, the symbol, PCB projects | 1 |
 | [OCR/](OCR/) | the note of every file: date, origin, title block, OCR text | 8 |
 
+<!-- module data: tools/module_specs.py, tools/forum_quotes.py -->
+
+**Rumblings from the factory:** [11 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
+<!-- /module data -->
+
 ## Photos
 
 _Photographs of the module itself: front, back, inside, racked._
